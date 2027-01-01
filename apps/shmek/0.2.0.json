@@ -1,0 +1,21 @@
+{
+  "id": "shmek",
+  "version": "0.2.0",
+  "exe": "SHMEK.exe",
+  "files": [
+    {
+      "path": "SHMEK.exe",
+      "size": 180858888,
+      "sha256": "ab1824f85bfd8e0e4128182c000c4003a3e042245b2967848d089b2a04b22424",
+      "url": "https://github.com/chernykh-mykhailo/myshcode-store/releases/download/shmek-v0.2.0/ab1824f85bfd8e0e4128182c000c4003a3e042245b2967848d089b2a04b22424.zst",
+      "packed": 78790225
+    },
+    {
+      "path": "SHMEK.pck",
+      "size": 1460684,
+      "sha256": "19296906afc797cb7b38b81abbede461bfbdf01564cba789b42054115ddb3bfe",
+      "url": "https://github.com/chernykh-mykhailo/myshcode-store/releases/download/shmek-v0.2.0/19296906afc797cb7b38b81abbede461bfbdf01564cba789b42054115ddb3bfe.zst",
+      "packed": 964630
+    }
+  ]
+}

@@ -10,6 +10,16 @@
       "version": "0.7",
       "manifest": "apps/hutir/0.7.json",
       "size": 187242954
+    },
+    {
+      "id": "shmek",
+      "name": "SHMEK",
+      "kind": "game",
+      "description": "",
+      "notes": "",
+      "version": "0.2.0",
+      "manifest": "apps/shmek/0.2.0.json",
+      "size": 182319572
     }
   ]
 }
