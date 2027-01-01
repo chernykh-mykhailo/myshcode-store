@@ -20,6 +20,16 @@
       "version": "0.2.0",
       "manifest": "apps/shmek/0.2.0.json",
       "size": 182319572
+    },
+    {
+      "id": "deadsoil",
+      "name": "Deadsoil",
+      "kind": "game",
+      "description": "Кооперативне виживання у світі, який можна копати.",
+      "notes": "",
+      "version": "2026.12.31",
+      "manifest": "apps/deadsoil/2026.12.31.json",
+      "size": 215502191
     }
   ]
 }

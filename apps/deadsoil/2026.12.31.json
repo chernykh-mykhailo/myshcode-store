@@ -1,0 +1,280 @@
+{
+  "id": "deadsoil",
+  "version": "2026.12.31",
+  "exe": "Deadsoil.exe",
+  "files": [
+    {
+      "path": "Deadsoil.exe",
+      "size": 180909568,
+      "sha256": "81b8abeb2fa5699a2d41207e4ee38b9f53f6cd13c96c7f3fb1e91c86d55b43ce",
+      "url": "https://github.com/chernykh-mykhailo/myshcode-store/releases/download/deadsoil-v2026.12.31/81b8abeb2fa5699a2d41207e4ee38b9f53f6cd13c96c7f3fb1e91c86d55b43ce.zst",
+      "packed": 78843265
+    },
+    {
+      "path": "Deadsoil.pck",
+      "size": 20356076,
+      "sha256": "0429d6c7f137b0884572b08fd68c272ea940adb15128a40cdb0a7c04c22f8f43",
+      "url": "https://github.com/chernykh-mykhailo/myshcode-store/releases/download/deadsoil-v2026.12.31/0429d6c7f137b0884572b08fd68c272ea940adb15128a40cdb0a7c04c22f8f43.zst",
+      "packed": 20025079
+    },
+    {
+      "path": "build_stamp.json",
+      "size": 22,
+      "sha256": "a745aa077786039d902fa6538430e7036f16f92619e4b32965a144e3fd6c813d",
+      "url": "https://github.com/chernykh-mykhailo/myshcode-store/releases/download/deadsoil-v2026.12.31/a745aa077786039d902fa6538430e7036f16f92619e4b32965a144e3fd6c813d.zst",
+      "packed": 31
+    },
+    {
+      "path": "libgodotsteam.windows.template_debug.x86_64.dll",
+      "size": 4325888,
+      "sha256": "c9ef4ddac020505bc6b609a85458998ae41c498c2f55246585decab23e4e93ab",
+      "url": "https://github.com/chernykh-mykhailo/myshcode-store/releases/download/deadsoil-v2026.12.31/c9ef4ddac020505bc6b609a85458998ae41c498c2f55246585decab23e4e93ab.zst",
+      "packed": 1286323
+    },
+    {
+      "path": "mods/_зразки/bat.glb",
+      "size": 48920,
+      "sha256": "927256411a7746c54dda22b6d71b2e7569bee459ff63a15933da872c18ee9550",
+      "url": "https://github.com/chernykh-mykhailo/myshcode-store/releases/download/deadsoil-v2026.12.31/927256411a7746c54dda22b6d71b2e7569bee459ff63a15933da872c18ee9550.zst",
+      "packed": 9143
+    },
+    {
+      "path": "mods/_зразки/blind.glb",
+      "size": 276100,
+      "sha256": "1d5ec2c526f8075f09c10f6ddd3286309c29265aac0de1881f3ddcc44fb33544",
+      "url": "https://github.com/chernykh-mykhailo/myshcode-store/releases/download/deadsoil-v2026.12.31/1d5ec2c526f8075f09c10f6ddd3286309c29265aac0de1881f3ddcc44fb33544.zst",
+      "packed": 33899
+    },
+    {
+      "path": "mods/_зразки/blind_night.glb",
+      "size": 235556,
+      "sha256": "c9f739f3db019ab7ceef2bb0b275adf58fa4f810dd9fc33789231e0f44c83e9d",
+      "url": "https://github.com/chernykh-mykhailo/myshcode-store/releases/download/deadsoil-v2026.12.31/c9f739f3db019ab7ceef2bb0b275adf58fa4f810dd9fc33789231e0f44c83e9d.zst",
+      "packed": 35411
+    },
+    {
+      "path": "mods/_зразки/boar.glb",
+      "size": 56292,
+      "sha256": "d7294a065681c0f27d2355aecb0ad03d8d5992e160392ca2e85d2aae9749a5e7",
+      "url": "https://github.com/chernykh-mykhailo/myshcode-store/releases/download/deadsoil-v2026.12.31/d7294a065681c0f27d2355aecb0ad03d8d5992e160392ca2e85d2aae9749a5e7.zst",
+      "packed": 9422
+    },
+    {
+      "path": "mods/_зразки/boss_bell.glb",
+      "size": 145848,
+      "sha256": "31371e7569accf12ae50a41d2ccfd12adfd4cec6775e67df32aba7b53d5719c3",
+      "url": "https://github.com/chernykh-mykhailo/myshcode-store/releases/download/deadsoil-v2026.12.31/31371e7569accf12ae50a41d2ccfd12adfd4cec6775e67df32aba7b53d5719c3.zst",
+      "packed": 20388
+    },
+    {
+      "path": "mods/_зразки/boss_ember.glb",
+      "size": 89156,
+      "sha256": "6969a181d446d044a8cbf78fd7309f4ee92b9a2330c72d29c65b31f3ba70e772",
+      "url": "https://github.com/chernykh-mykhailo/myshcode-store/releases/download/deadsoil-v2026.12.31/6969a181d446d044a8cbf78fd7309f4ee92b9a2330c72d29c65b31f3ba70e772.zst",
+      "packed": 13454
+    },
+    {
+      "path": "mods/_зразки/boss_horn.glb",
+      "size": 141500,
+      "sha256": "af372b65e9377af8b2a8b7b38b35b119c6f5af09f1a97fc6c9d4708fc178edc9",
+      "url": "https://github.com/chernykh-mykhailo/myshcode-store/releases/download/deadsoil-v2026.12.31/af372b65e9377af8b2a8b7b38b35b119c6f5af09f1a97fc6c9d4708fc178edc9.zst",
+      "packed": 22016
+    },
+    {
+      "path": "mods/_зразки/boss_mire.glb",
+      "size": 132628,
+      "sha256": "3cd770935265279c6a6c201e7a41478981b5d168e6bea7131c7574a61cf1f940",
+      "url": "https://github.com/chernykh-mykhailo/myshcode-store/releases/download/deadsoil-v2026.12.31/3cd770935265279c6a6c201e7a41478981b5d168e6bea7131c7574a61cf1f940.zst",
+      "packed": 20478
+    },
+    {
+      "path": "mods/_зразки/boss_rime.glb",
+      "size": 83444,
+      "sha256": "7694ab9154e18816b58e87eb00e3d7ad5e2906b1d13109a6c562e7cfd1b2f131",
+      "url": "https://github.com/chernykh-mykhailo/myshcode-store/releases/download/deadsoil-v2026.12.31/7694ab9154e18816b58e87eb00e3d7ad5e2906b1d13109a6c562e7cfd1b2f131.zst",
+      "packed": 14344
+    },
+    {
+      "path": "mods/_зразки/candler.glb",
+      "size": 143652,
+      "sha256": "60db0c1b925e6842394d85468316ca7a47e73bfc6e403dad204b10a40317f95c",
+      "url": "https://github.com/chernykh-mykhailo/myshcode-store/releases/download/deadsoil-v2026.12.31/60db0c1b925e6842394d85468316ca7a47e73bfc6e403dad204b10a40317f95c.zst",
+      "packed": 22548
+    },
+    {
+      "path": "mods/_зразки/darling.glb",
+      "size": 49088,
+      "sha256": "8c6cc8894d3f7d2cc7f39c21136e66c5a132cfa1553218ec3fffcd05e4fa697f",
+      "url": "https://github.com/chernykh-mykhailo/myshcode-store/releases/download/deadsoil-v2026.12.31/8c6cc8894d3f7d2cc7f39c21136e66c5a132cfa1553218ec3fffcd05e4fa697f.zst",
+      "packed": 9895
+    },
+    {
+      "path": "mods/_зразки/darling_angry.glb",
+      "size": 75260,
+      "sha256": "fa1e70a31e4a0e25ce81817f597f4a7b5f1019aaa1f2317527f0b929e824cee7",
+      "url": "https://github.com/chernykh-mykhailo/myshcode-store/releases/download/deadsoil-v2026.12.31/fa1e70a31e4a0e25ce81817f597f4a7b5f1019aaa1f2317527f0b929e824cee7.zst",
+      "packed": 11826
+    },
+    {
+      "path": "mods/_зразки/deer.glb",
+      "size": 78488,
+      "sha256": "488589c395087cf9e80bf8e7ca9f471f5dba8b1948e740fb93ece1ef5e7d3382",
+      "url": "https://github.com/chernykh-mykhailo/myshcode-store/releases/download/deadsoil-v2026.12.31/488589c395087cf9e80bf8e7ca9f471f5dba8b1948e740fb93ece1ef5e7d3382.zst",
+      "packed": 13007
+    },
+    {
+      "path": "mods/_зразки/digger.glb",
+      "size": 255308,
+      "sha256": "bf4ed19e12bda5d5c70b831f96c1f2b2f49a6d88c2825a8ae3e8d4588df95b9c",
+      "url": "https://github.com/chernykh-mykhailo/myshcode-store/releases/download/deadsoil-v2026.12.31/bf4ed19e12bda5d5c70b831f96c1f2b2f49a6d88c2825a8ae3e8d4588df95b9c.zst",
+      "packed": 34595
+    },
+    {
+      "path": "mods/_зразки/digger_night.glb",
+      "size": 186392,
+      "sha256": "0665678cca4058d6c7c573b8bb54e930d3d1f2b8ff6475298788c85fcc3f67e2",
+      "url": "https://github.com/chernykh-mykhailo/myshcode-store/releases/download/deadsoil-v2026.12.31/0665678cca4058d6c7c573b8bb54e930d3d1f2b8ff6475298788c85fcc3f67e2.zst",
+      "packed": 28721
+    },
+    {
+      "path": "mods/_зразки/dozer.glb",
+      "size": 48660,
+      "sha256": "278ebec1b0272ce6fda12d96a5da422ebe6c691878a761511b455599be6ab67b",
+      "url": "https://github.com/chernykh-mykhailo/myshcode-store/releases/download/deadsoil-v2026.12.31/278ebec1b0272ce6fda12d96a5da422ebe6c691878a761511b455599be6ab67b.zst",
+      "packed": 9833
+    },
+    {
+      "path": "mods/_зразки/drowned.glb",
+      "size": 301944,
+      "sha256": "00e312023d8ba26d7c593586045ed0ce24d1f23892e189b35a6667730723f46d",
+      "url": "https://github.com/chernykh-mykhailo/myshcode-store/releases/download/deadsoil-v2026.12.31/00e312023d8ba26d7c593586045ed0ce24d1f23892e189b35a6667730723f46d.zst",
+      "packed": 39325
+    },
+    {
+      "path": "mods/_зразки/drowned_night.glb",
+      "size": 238124,
+      "sha256": "bc6bb3f12f7324648944ef167d0e7c821bf01cdfb52217fdd8581d44a219de5e",
+      "url": "https://github.com/chernykh-mykhailo/myshcode-store/releases/download/deadsoil-v2026.12.31/bc6bb3f12f7324648944ef167d0e7c821bf01cdfb52217fdd8581d44a219de5e.zst",
+      "packed": 33773
+    },
+    {
+      "path": "mods/_зразки/goat.glb",
+      "size": 93100,
+      "sha256": "46e5edeb943f9e29bbc3e1388da725fb76c6a96df8a8820b4653fdde410c7216",
+      "url": "https://github.com/chernykh-mykhailo/myshcode-store/releases/download/deadsoil-v2026.12.31/46e5edeb943f9e29bbc3e1388da725fb76c6a96df8a8820b4653fdde410c7216.zst",
+      "packed": 15002
+    },
+    {
+      "path": "mods/_зразки/hare.glb",
+      "size": 44956,
+      "sha256": "893e65fdf1c1838363021124c821e2eec2dbb48f4eb1c24e350b4fab512f5d19",
+      "url": "https://github.com/chernykh-mykhailo/myshcode-store/releases/download/deadsoil-v2026.12.31/893e65fdf1c1838363021124c821e2eec2dbb48f4eb1c24e350b4fab512f5d19.zst",
+      "packed": 9347
+    },
+    {
+      "path": "mods/_зразки/hurler.glb",
+      "size": 285936,
+      "sha256": "48b840d727f074c2c3512eb4e1ce7d61d7f6c1a83ae58b2c8fce3ecfcd8eba1d",
+      "url": "https://github.com/chernykh-mykhailo/myshcode-store/releases/download/deadsoil-v2026.12.31/48b840d727f074c2c3512eb4e1ce7d61d7f6c1a83ae58b2c8fce3ecfcd8eba1d.zst",
+      "packed": 40182
+    },
+    {
+      "path": "mods/_зразки/hurler_night.glb",
+      "size": 225568,
+      "sha256": "e4e61032de1d33054e43e1fd955f9a47bc3f38971be7bba1484df330c196ab37",
+      "url": "https://github.com/chernykh-mykhailo/myshcode-store/releases/download/deadsoil-v2026.12.31/e4e61032de1d33054e43e1fd955f9a47bc3f38971be7bba1484df330c196ab37.zst",
+      "packed": 35818
+    },
+    {
+      "path": "mods/_зразки/kin.glb",
+      "size": 363272,
+      "sha256": "a2596a41aeb8bd73aa144c14b286c9e17a3bf7f1e7f9cd11825693f330d4490e",
+      "url": "https://github.com/chernykh-mykhailo/myshcode-store/releases/download/deadsoil-v2026.12.31/a2596a41aeb8bd73aa144c14b286c9e17a3bf7f1e7f9cd11825693f330d4490e.zst",
+      "packed": 45525
+    },
+    {
+      "path": "mods/_зразки/knocker.glb",
+      "size": 145032,
+      "sha256": "c9ad9766cd5654d961a36cfa986951c88680cdb727f8c62704d1c312668143c2",
+      "url": "https://github.com/chernykh-mykhailo/myshcode-store/releases/download/deadsoil-v2026.12.31/c9ad9766cd5654d961a36cfa986951c88680cdb727f8c62704d1c312668143c2.zst",
+      "packed": 19121
+    },
+    {
+      "path": "mods/_зразки/midge.glb",
+      "size": 61648,
+      "sha256": "a5d4090b670b4f735c55785e4c12e9ee8c6b203f20d9fb9706897e7d4d189169",
+      "url": "https://github.com/chernykh-mykhailo/myshcode-store/releases/download/deadsoil-v2026.12.31/a5d4090b670b4f735c55785e4c12e9ee8c6b203f20d9fb9706897e7d4d189169.zst",
+      "packed": 12813
+    },
+    {
+      "path": "mods/_зразки/mossling.glb",
+      "size": 78004,
+      "sha256": "3c1d0c0cf48e55976102251e584fe05b47ed50230345f09b38b48900e1f900a3",
+      "url": "https://github.com/chernykh-mykhailo/myshcode-store/releases/download/deadsoil-v2026.12.31/3c1d0c0cf48e55976102251e584fe05b47ed50230345f09b38b48900e1f900a3.zst",
+      "packed": 13075
+    },
+    {
+      "path": "mods/_зразки/scarecrow.glb",
+      "size": 86604,
+      "sha256": "573fd34f1a94b7341bf1f8367ac6f4308e51164f74d1b332dc3a370e3a71305d",
+      "url": "https://github.com/chernykh-mykhailo/myshcode-store/releases/download/deadsoil-v2026.12.31/573fd34f1a94b7341bf1f8367ac6f4308e51164f74d1b332dc3a370e3a71305d.zst",
+      "packed": 12484
+    },
+    {
+      "path": "mods/_зразки/walker.glb",
+      "size": 281420,
+      "sha256": "fd07377f5c52345e557d211100b5908f6b2950dbaaa039a712e2c9eff8052a5e",
+      "url": "https://github.com/chernykh-mykhailo/myshcode-store/releases/download/deadsoil-v2026.12.31/fd07377f5c52345e557d211100b5908f6b2950dbaaa039a712e2c9eff8052a5e.zst",
+      "packed": 33898
+    },
+    {
+      "path": "mods/_зразки/walker_night.glb",
+      "size": 250944,
+      "sha256": "84342ae1d49a4d40bc9e9a6e8f374de4c36dc8d06fe51dc25c6e72d1e109ee42",
+      "url": "https://github.com/chernykh-mykhailo/myshcode-store/releases/download/deadsoil-v2026.12.31/84342ae1d49a4d40bc9e9a6e8f374de4c36dc8d06fe51dc25c6e72d1e109ee42.zst",
+      "packed": 36570
+    },
+    {
+      "path": "mods/ЗВУКИ.md",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "url": "https://github.com/chernykh-mykhailo/myshcode-store/releases/download/deadsoil-v2026.12.31/e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855.zst",
+      "packed": 9
+    },
+    {
+      "path": "mods/МОДЕЛІ.md",
+      "size": 8683,
+      "sha256": "ec7c0239461a56732542ee0742438e7061d9238d18d3f4f6a5a8faec2267462f",
+      "url": "https://github.com/chernykh-mykhailo/myshcode-store/releases/download/deadsoil-v2026.12.31/ec7c0239461a56732542ee0742438e7061d9238d18d3f4f6a5a8faec2267462f.zst",
+      "packed": 3312
+    },
+    {
+      "path": "mods/МУЗИКА.md",
+      "size": 6420,
+      "sha256": "d367286d827026d81284d18229ecdf66c306d34e32c3c6003799941176987aa7",
+      "url": "https://github.com/chernykh-mykhailo/myshcode-store/releases/download/deadsoil-v2026.12.31/d367286d827026d81284d18229ecdf66c306d34e32c3c6003799941176987aa7.zst",
+      "packed": 2937
+    },
+    {
+      "path": "mods/ЧИТАЙ.md",
+      "size": 2222,
+      "sha256": "682e2e0866ef38cc86560a97fc8ac1711839950787293514e72600a75ce780f8",
+      "url": "https://github.com/chernykh-mykhailo/myshcode-store/releases/download/deadsoil-v2026.12.31/682e2e0866ef38cc86560a97fc8ac1711839950787293514e72600a75ce780f8.zst",
+      "packed": 1092
+    },
+    {
+      "path": "sounds.pck",
+      "size": 5071340,
+      "sha256": "843246edaf2a1c859678837a497fedddedc584b370c5023d88e92a61588ec65b",
+      "url": "https://github.com/chernykh-mykhailo/myshcode-store/releases/download/deadsoil-v2026.12.31/843246edaf2a1c859678837a497fedddedc584b370c5023d88e92a61588ec65b.zst",
+      "packed": 4003373
+    },
+    {
+      "path": "steam_api64.dll",
+      "size": 319128,
+      "sha256": "8de54d32508e216c9135b8bf025749243d44e404c1c22a8e5fe35acecabe7a9c",
+      "url": "https://github.com/chernykh-mykhailo/myshcode-store/releases/download/deadsoil-v2026.12.31/8de54d32508e216c9135b8bf025749243d44e404c1c22a8e5fe35acecabe7a9c.zst",
+      "packed": 151071
+    }
+  ]
+}
