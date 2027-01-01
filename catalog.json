@@ -40,6 +40,16 @@
       "version": "1.0.26",
       "manifest": "apps/break-the-mountain/1.0.26.json",
       "size": 214323712
+    },
+    {
+      "id": "neon-mop",
+      "name": "Неонова швабра (прибиральник)",
+      "kind": "game",
+      "description": "Інкрементал про прибиральника після вбивць.",
+      "notes": "",
+      "version": "0.1.0",
+      "manifest": "apps/neon-mop/0.1.0.json",
+      "size": 181944424
     }
   ]
 }

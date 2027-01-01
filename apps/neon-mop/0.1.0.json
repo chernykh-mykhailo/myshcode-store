@@ -1,0 +1,21 @@
+{
+  "id": "neon-mop",
+  "version": "0.1.0",
+  "exe": "NeonMop.exe",
+  "files": [
+    {
+      "path": "NeonMop.exe",
+      "size": 180858888,
+      "sha256": "ab1824f85bfd8e0e4128182c000c4003a3e042245b2967848d089b2a04b22424",
+      "url": "https://github.com/chernykh-mykhailo/myshcode-store/releases/download/neon-mop-v0.1.0/ab1824f85bfd8e0e4128182c000c4003a3e042245b2967848d089b2a04b22424.zst",
+      "packed": 78790225
+    },
+    {
+      "path": "NeonMop.pck",
+      "size": 1085536,
+      "sha256": "a4c4d351714e7eddc7b3c0fed9e062458f19687fad1df8c0148d30eb95c07022",
+      "url": "https://github.com/chernykh-mykhailo/myshcode-store/releases/download/neon-mop-v0.1.0/a4c4d351714e7eddc7b3c0fed9e062458f19687fad1df8c0148d30eb95c07022.zst",
+      "packed": 784848
+    }
+  ]
+}
