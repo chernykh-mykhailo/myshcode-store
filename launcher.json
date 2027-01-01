@@ -1,10 +1,10 @@
 {
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNzdxYWNSOURXdXczNmhheEtxVUVZMVZGNWRwZFBNS21Sa3dSL1Z3R1BzMDc1azdOOVFiem5iWmJPR1RZVE93SFV1dk4zYk1IcUJZcG9Pc21jcHlKR1FSN0c2YWtmUWdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODM5MzE1CWZpbGU6TXlzaENvZGVfMC4xLjZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS42Cm45d296c0FuRmY0MkRXMG93VzhITjA4ZHl4TWJuVlJTaitldmk4Snd4eWNXREh5eHBRbGZOWlVYa1IxRHdIYXIvZjRITGk3RUpvQndXcHk5Ny9IWUN3PT0K",
-                                             "url":  "https://github.com/chernykh-mykhailo/myshcode-store/releases/download/launcher-v0.1.6/MyshCode-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNzdxYWNSOURXdTZjeGg3cVBzelBkUjhEVzhtazY3ZXZyaXR3WmlSYWVmeXRiekpRRDZaR2ZQV21EbEpsZ3k3Z0tlTlNicDM4ZVRrYnI1WG5XUGt5NmM0WWtEN1JUMkFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODQyMTQwCWZpbGU6TXlzaENvZGVfMC4xLjdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS43Cnl5aVpMRXlld2xrOXB0RjZtMnc2d2JuUmZCdE4xb3VtU1pnOWlYd3FORnRQakd0NU5pRHg5VHVUcXVlc2hHVnFHRVBtVUl0ZzJsWW5NVW5uUE56RkJ3PT0K",
+                                             "url":  "https://github.com/chernykh-mykhailo/myshcode-store/releases/download/launcher-v0.1.7/MyshCode-setup.exe"
                                          }
                   },
-    "version":  "0.1.6",
-    "notes":  "Гілки ігор: вікно «Версії та бета», приватні версії за ключем"
+    "version":  "0.1.7",
+    "notes":  "Перенесення ігор між дисками, пошук перенесених вручну, попередження про місце на сервері"
 }
