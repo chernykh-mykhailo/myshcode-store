@@ -50,6 +50,16 @@
       "version": "0.1.0",
       "manifest": "apps/neon-mop/0.1.0.json",
       "size": 181944424
+    },
+    {
+      "id": "neon-overkill",
+      "name": "Neon Overkill",
+      "kind": "game",
+      "description": "Інкрементальний автошутер з видом згори.",
+      "notes": "",
+      "version": "0.1.0",
+      "manifest": "apps/neon-overkill/0.1.0.json",
+      "size": 181688112
     }
   ]
 }
