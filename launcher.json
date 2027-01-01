@@ -1,10 +1,10 @@
 {
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNzdxYWNSOURXdTVKUXFLb2IzY2ZXNC9NYXI5WWhqd2cwaUNqTDIwQ0NpNytJZU1RWWUybUhRMTBrWGJTQkhrci8yblhYb0pmWmkyZFdnTU9ZcEJPeG5aS014dTQ4V0FRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODM2MTIwCWZpbGU6TXlzaENvZGVfMC4xLjRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS40CkRjSlZMb0xucy9HenNDa3k2WThQRUs5YzJQQnNIeWtZM1FqU3BEbU15TTdMK2p6aXp4TUlFQldwTThGdTlrdGxoZGVPVk56UDdtMjN0S2hxa0k1WUJnPT0K",
-                                             "url":  "https://github.com/chernykh-mykhailo/myshcode-store/releases/download/launcher-v0.1.4/MyshCode-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNzdxYWNSOURXdXlEcXZ1RTF3RERpZkhES3BWSjhYWGJsWUU3S01ZSFh6dGIrKzVBcWt5Q1YwMkQrTkh4eU5xQlcvQnFCZVkvc2VWSUxaenFOcmhaY0p1bHh3MWFSc1FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODM3NzExCWZpbGU6TXlzaENvZGVfMC4xLjVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS41CjJPMmxrMVJiQmNKTUcweDEvZXNjT1czbkhvTk5nOWRBSlZDTm80Uld0WS9oblUxdlNXLzU4K3ZPS2RaQkxPbklUcG9rWWpleklpRERnK2MrNW94cUNnPT0K",
+                                             "url":  "https://github.com/chernykh-mykhailo/myshcode-store/releases/download/launcher-v0.1.5/MyshCode-setup.exe"
                                          }
                   },
-    "version":  "0.1.4",
-    "notes":  "Друзі можуть викладати свої проєкти"
+    "version":  "0.1.5",
+    "notes":  "Проєкти друзів за ключем, ключі авторів, журнал"
 }
