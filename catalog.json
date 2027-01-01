@@ -1,0 +1,15 @@
+{
+  "name": "MyshCode",
+  "apps": [
+    {
+      "id": "hutir",
+      "name": "Хутір опівночі",
+      "kind": "game",
+      "description": "Тестова версія. Як грати разом, читай у ПРОЧИТАЙ.txt в папці гри.",
+      "notes": "",
+      "version": "0.7",
+      "manifest": "apps/hutir/0.7.json",
+      "size": 187242954
+    }
+  ]
+}

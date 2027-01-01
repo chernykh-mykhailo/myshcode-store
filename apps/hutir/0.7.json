@@ -1,0 +1,56 @@
+{
+  "id": "hutir",
+  "version": "0.7",
+  "exe": "Hutir.exe",
+  "files": [
+    {
+      "path": "Hutir.exe",
+      "size": 180858888,
+      "sha256": "ab1824f85bfd8e0e4128182c000c4003a3e042245b2967848d089b2a04b22424",
+      "url": "https://github.com/chernykh-mykhailo/myshcode-store/releases/download/hutir-v0.7/ab1824f85bfd8e0e4128182c000c4003a3e042245b2967848d089b2a04b22424.zst",
+      "packed": 78790225
+    },
+    {
+      "path": "Hutir.pck",
+      "size": 1733860,
+      "sha256": "1f06efcac08f6498c9c218fb4bff8d03041e28b68496dde70d27b8f1705d73c7",
+      "url": "https://github.com/chernykh-mykhailo/myshcode-store/releases/download/hutir-v0.7/1f06efcac08f6498c9c218fb4bff8d03041e28b68496dde70d27b8f1705d73c7.zst",
+      "packed": 1508423
+    },
+    {
+      "path": "LICENSE-Godot.txt",
+      "size": 1246,
+      "sha256": "c253523962f9721755b67aecdf256923293faa8ee2865f61a6c0fcb426a111a0",
+      "url": "https://github.com/chernykh-mykhailo/myshcode-store/releases/download/hutir-v0.7/c253523962f9721755b67aecdf256923293faa8ee2865f61a6c0fcb426a111a0.zst",
+      "packed": 789
+    },
+    {
+      "path": "LICENSE-GodotSteam.md",
+      "size": 1110,
+      "sha256": "4b72012dba000de1e0b4c0183e5ed99f4fe8e949f50e570442f692ce3995bae2",
+      "url": "https://github.com/chernykh-mykhailo/myshcode-store/releases/download/hutir-v0.7/4b72012dba000de1e0b4c0183e5ed99f4fe8e949f50e570442f692ce3995bae2.zst",
+      "packed": 701
+    },
+    {
+      "path": "libgodotsteam.windows.template_debug.x86_64.dll",
+      "size": 4325888,
+      "sha256": "c9ef4ddac020505bc6b609a85458998ae41c498c2f55246585decab23e4e93ab",
+      "url": "https://github.com/chernykh-mykhailo/myshcode-store/releases/download/hutir-v0.7/c9ef4ddac020505bc6b609a85458998ae41c498c2f55246585decab23e4e93ab.zst",
+      "packed": 1286323
+    },
+    {
+      "path": "steam_api64.dll",
+      "size": 319128,
+      "sha256": "8de54d32508e216c9135b8bf025749243d44e404c1c22a8e5fe35acecabe7a9c",
+      "url": "https://github.com/chernykh-mykhailo/myshcode-store/releases/download/hutir-v0.7/8de54d32508e216c9135b8bf025749243d44e404c1c22a8e5fe35acecabe7a9c.zst",
+      "packed": 151071
+    },
+    {
+      "path": "ПРОЧИТАЙ.txt",
+      "size": 2834,
+      "sha256": "e6b1647ddca799e66c10553661b795478020902198ff624b12ad42697272eb59",
+      "url": "https://github.com/chernykh-mykhailo/myshcode-store/releases/download/hutir-v0.7/e6b1647ddca799e66c10553661b795478020902198ff624b12ad42697272eb59.zst",
+      "packed": 1264
+    }
+  ]
+}
