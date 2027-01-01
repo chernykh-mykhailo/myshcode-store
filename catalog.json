@@ -30,6 +30,16 @@
       "version": "2026.12.31",
       "manifest": "apps/deadsoil/2026.12.31.json",
       "size": 215502191
+    },
+    {
+      "id": "break-the-mountain",
+      "name": "Break the Mountain",
+      "kind": "game",
+      "description": "",
+      "notes": "",
+      "version": "1.0.26",
+      "manifest": "apps/break-the-mountain/1.0.26.json",
+      "size": 214323712
     }
   ]
 }

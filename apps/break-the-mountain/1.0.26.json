@@ -1,0 +1,14 @@
+{
+  "id": "break-the-mountain",
+  "version": "1.0.26",
+  "exe": "break-the-mountain.exe",
+  "files": [
+    {
+      "path": "break-the-mountain.exe",
+      "size": 214323712,
+      "sha256": "5f3db8883128c251c7809f190fb61bd7da3b46f2d097e392d080e2f96d9f17b0",
+      "url": "https://github.com/chernykh-mykhailo/myshcode-store/releases/download/break-the-mountain-v1.0.26/5f3db8883128c251c7809f190fb61bd7da3b46f2d097e392d080e2f96d9f17b0.zst",
+      "packed": 207927093
+    }
+  ]
+}
