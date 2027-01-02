@@ -1,10 +1,10 @@
 {
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNzdxYWNSOURXdTFSMkRweFA2VG85Tld6WlNVSTRIREJkYy9vVUxZTkVNbTloUkZ1OEUrSWcyMytmSkczWkNEeEo2S0VjRFV6Y3dCbXNnVnpxYzArOHQ3clgvWkVoSFFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODU5MDY3CWZpbGU6TXlzaENvZGVfMC4xLjEzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuMTMKZEF2NVRVNDQza1JGSEpyWmR2eDRyb3VkTEVtZkZhNFF5clBwdmpnNlBvcDAvVm5qK2JDc296NTg2b2JHQVo5aVp2OGxUYjFuZEZIenNMckROOVE4QUE9PQo=",
-                                             "url":  "https://github.com/chernykh-mykhailo/myshcode-store/releases/download/launcher-v0.1.13/MyshCode-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNzdxYWNSOURXdThZRnJvSThqblNMeXJ6djFvU3o5ZjRwRjVldmF6N0hBUUFVTTFaYVhmTm5qZThEdGh4NTYzdU9sQU5ORGRWVDY0REEzbmFhRmh1UkVHSEVSU3lzeWdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODU5NTE2CWZpbGU6TXlzaENvZGVfMC4xLjE0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuMTQKSVQ5U3BOWGhxRkxhWVBXMEFkTnZvempmdUJHZ1FROHNiZDJab3JWSWNXaE5SNlZxSkk0SFpuZHpNSFZKdGtrU0NrcGpkcDlKelY0bS8vVytuV0xGQmc9PQo=",
+                                             "url":  "https://github.com/chernykh-mykhailo/myshcode-store/releases/download/launcher-v0.1.14/MyshCode-setup.exe"
                                          }
                   },
-    "version":  "0.1.13",
-    "notes":  "Новий значок"
+    "version":  "0.1.14",
+    "notes":  "Кнопка «Оновити» й перевірка оновлень"
 }
