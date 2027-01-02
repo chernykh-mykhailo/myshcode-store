@@ -1,10 +1,10 @@
 {
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNzdxYWNSOURXdTlwOGxOZUk5UVVtL0cyZ04vYkRNbWpkcFBMTUFQdHBRNTR5bEI4cEJRU0htOHhjeGMvQSsrWE9vQVRDLy9za3JuNkVGRDArdHVEUzczSmx5TG05VWdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODYzMTIxCWZpbGU6TXlzaENvZGVfMC4xLjE2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuMTYKMjFUUjNFOUp2WkYxUGVncy9CNG0xc2tRaEJWbzZ1bU8yRHphL0hBTFNOT2JQZ0x0NzFHKy9jais1MGZSZC8xbWh2bkpma3FwRjVTWURjZkVCTHFrRGc9PQo=",
-                                             "url":  "https://github.com/chernykh-mykhailo/myshcode-store/releases/download/launcher-v0.1.16/MyshCode-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNzdxYWNSOURXdTAzNDB2eHVKNkJKL1ZpRDBUODU3R3ZBR0R6cU9seEZWN3JONzlkc0RRN3pwdXVCVDlGZkl0dm1vNmsrWUNyR044eDBrUlRuZDlQZGdRVEMvYVhMaFFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODkyNjEyCWZpbGU6TXlzaENvZGVfMC4xLjE3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuMTcKWFU4OXB2d1FZaHBUVUZTeEtTYW1vNjdJQ0hhOUl1WkhSUm1MSWxLTFNvNGVod1M5WmFVSEp1TXcxNHNxcDhiSWRONkd0Y2l1eDBaWkljdlVYNzU4QkE9PQo=",
+                                             "url":  "https://github.com/chernykh-mykhailo/myshcode-store/releases/download/launcher-v0.1.17/MyshCode-setup.exe"
                                          }
                   },
-    "version":  "0.1.16",
-    "notes":  "Сторінки ігор: банер, скріншоти, опис, вимоги"
+    "version":  "0.1.17",
+    "notes":  "Кнопка «APK на телефон»"
 }
