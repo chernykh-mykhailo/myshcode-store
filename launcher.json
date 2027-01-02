@@ -1,10 +1,10 @@
 {
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNzdxYWNSOURXdTZjeGg3cVBzelBkUjhEVzhtazY3ZXZyaXR3WmlSYWVmeXRiekpRRDZaR2ZQV21EbEpsZ3k3Z0tlTlNicDM4ZVRrYnI1WG5XUGt5NmM0WWtEN1JUMkFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODQyMTQwCWZpbGU6TXlzaENvZGVfMC4xLjdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS43Cnl5aVpMRXlld2xrOXB0RjZtMnc2d2JuUmZCdE4xb3VtU1pnOWlYd3FORnRQakd0NU5pRHg5VHVUcXVlc2hHVnFHRVBtVUl0ZzJsWW5NVW5uUE56RkJ3PT0K",
-                                             "url":  "https://github.com/chernykh-mykhailo/myshcode-store/releases/download/launcher-v0.1.7/MyshCode-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNzdxYWNSOURXdTZGbU1DMkVXYzJPOUZqeGJUWlk4TFB0QjBDM09uYWw1M281ZUhSeDVQRHAxaG1FSmVheHlFamltbkJjMWU4Q1VLTm9MRHdCdDU1amhNWndJR2xLTndzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODUzNTg2CWZpbGU6TXlzaENvZGVfMC4xLjhfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS44Ck5wbTJUcXVNaEViNkhsdVd5QlBzVjFWM3AzdmgyUzhTTks2bHh3TEEybFVIbFhxME5XTDk3T2pIR1M1cy9ZQkV2bG5zSUROMERlcStpQTVrVWtKaUFRPT0K",
+                                             "url":  "https://github.com/chernykh-mykhailo/myshcode-store/releases/download/launcher-v0.1.8/MyshCode-setup.exe"
                                          }
                   },
-    "version":  "0.1.7",
-    "notes":  "Перенесення ігор між дисками, пошук перенесених вручну, попередження про місце на сервері"
+    "version":  "0.1.8",
+    "notes":  "Перевірка вільного місця перед перенесенням, галочка приватної гілки ставиться сама"
 }
