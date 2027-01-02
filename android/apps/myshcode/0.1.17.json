@@ -1,0 +1,14 @@
+{
+  "id": "myshcode",
+  "version": "0.1.17",
+  "exe": "app.apk",
+  "files": [
+    {
+      "path": "app.apk",
+      "size": 9459705,
+      "sha256": "94a0d05b680578ef909ca22532a27d1bce8d9a4ab9552437f04a73d1d8b75997",
+      "url": "https://github.com/chernykh-mykhailo/myshcode-store/releases/download/myshcode-v0.1.17/94a0d05b680578ef909ca22532a27d1bce8d9a4ab9552437f04a73d1d8b75997.zst",
+      "packed": 4171321
+    }
+  ]
+}

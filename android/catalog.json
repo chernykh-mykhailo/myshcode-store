@@ -1,0 +1,15 @@
+{
+  "name": "MyshCode",
+  "apps": [
+    {
+      "id": "myshcode",
+      "name": "MyshCode",
+      "kind": "game",
+      "description": "Лаунчер ігор і програм MyshCode Studio.",
+      "notes": "Перша версія для Android",
+      "version": "0.1.17",
+      "manifest": "apps/myshcode/0.1.17.json",
+      "size": 9459705
+    }
+  ]
+}
