@@ -1,10 +1,10 @@
 {
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNzdxYWNSOURXdTV5ZXZSMkFFdVZyRXZtbks4aEw3WVM3QWR0VWljdFR3ZVJES2I1OGl5R3BnRWg3RWRWcTBJSE9PK1RIOXBYazFhd0Q3ZjhISmhnRU56Szgwa24wb2d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODU1OTU4CWZpbGU6TXlzaENvZGVfMC4xLjEwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuMTAKR3F4RXZtWFc3eFZzTzVTTGZsemgycWc5aHFkREJESVZyNkFUYkFqT0l2ZGVWNUVmaGoxODVkSWtZWHU5di9nSU85d3JWbTVJaTUyRFdzTVBXRzJ2QUE9PQo=",
-                                             "url":  "https://github.com/chernykh-mykhailo/myshcode-store/releases/download/launcher-v0.1.10/MyshCode-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNzdxYWNSOURXdTZ2NWo1RnhZS0NUeHpzZEJ1UlNwaXhzaUgrOEtMWWJiR1U3azNZSTFxNUZLSTJRRy9KV01SN1ZTTGJOc2NjZWlSQzJWMmNkUXBoOWRhemN1NmZSemc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODU3NzU0CWZpbGU6TXlzaENvZGVfMC4xLjExX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuMTEKR1dHRFJpck1ic1Axb1ZqTGZoamhvOUdJc2tQbjloK0xrdjhtTnJxb3BSM3BycXdOemNRL056RTdPZjg2bExaVEo4YXd2RUs4dnl5NHQ0RVY2OUhFQ3c9PQo=",
+                                             "url":  "https://github.com/chernykh-mykhailo/myshcode-store/releases/download/launcher-v0.1.11/MyshCode-setup.exe"
                                          }
                   },
-    "version":  "0.1.10",
-    "notes":  "Вікно пам\u0027ятає положення й розмір, екран оновлення з прогресом"
+    "version":  "0.1.11",
+    "notes":  "Новий логотип і заставка, відвязка Telegram, оновлення без вікна інсталятора"
 }
